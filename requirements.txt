@@ -1,0 +1,11 @@
+gradio
+pandas
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+google-generativeai
+sentence-transformers
+requests
+google-search-results
+python-dotenv

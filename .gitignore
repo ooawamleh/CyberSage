@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+faiss_index_gradio/
+
+# SECURITY: Ignore the environment file containing keys
+.env
