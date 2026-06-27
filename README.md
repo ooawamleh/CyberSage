@@ -1,6 +1,6 @@
-# 🛡️ SecuNaut – AI Cybersecurity Consultant
+# 🛡️ CyberSage – AI Cybersecurity Consultant
 
-**SecuNaut** is an AI-powered cybersecurity assistant designed to provide **defensive guidance, policy search, ISO standards reference, and URL safety checks**. It combines **Retrieval-Augmented Generation (RAG)**, LangChain agents, and external tools to answer questions, educate users, and help organizations follow best security practices.
+**CyberSage** is an AI-powered cybersecurity assistant designed to provide **defensive guidance, policy search, ISO standards reference, and URL safety checks**. It combines **Retrieval-Augmented Generation (RAG)**, LangChain agents, and external tools to answer questions, educate users, and help organizations follow best security practices.
 
 It’s built as a **Gradio interface**, allowing users to interact with a professional AI consultant in real time.
 
@@ -36,8 +36,8 @@ It’s built as a **Gradio interface**, allowing users to interact with a profes
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/SecuNaut.git
-cd SecuNaut
+git clone https://github.com/your-username/CyberSage.git
+cd CyberSage
 ```
 
 ### 2. Create a virtual environment
